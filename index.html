@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Fresh Nigerian meals prepared with care and delivered across selected areas of Lagos."><title>Vickies Kitchen | Fresh Nigerian Food in Lagos</title><link rel="stylesheet" href="styles.css"></head><body>
+
+<header class="site-header"><div class="container nav">
+<a class="brand" href="index.html">Vickies <span>Kitchen.</span></a>
+<nav class="nav-links"><a href="index.html" class="current">Home</a><a href="index.html#menu">Our Menu</a><a href="index.html#story">Our Story</a><a href="checkout.html" class="">Checkout</a></nav>
+<div class="nav-actions"><button class="btn" onclick="openCart()">Basket <span class="cart-count" data-cart-count>0</span></button><button class="menu-toggle" onclick="toggleNav()" aria-label="Open navigation">☰</button></div>
+</div></header>
+
+<main>
+<section class="hero"><div class="container hero-grid"><div><span class="eyebrow">A little taste of home</span><h1>Good food.<br><em>Good mood.</em><br>Every single time.</h1><p class="hero-copy">From smoky party jollof to rich, comforting soups, get your Nigerian favourites freshly prepared and delivered to your door.</p><div class="hero-actions"><a class="btn" href="#menu">Explore the menu <span>→</span></a><a class="btn btn-light" href="https://wa.me/2348000000000">Chat with us</a></div><div class="hero-note"><span class="pill"><i class="dot"></i> Kitchen status to be confirmed</span><span>Freshly prepared in Lagos</span></div></div>
+<div class="hero-photo"><img src="https://www.houseofasunta.com/assets/jollof-rice-D8oVhqFx.jpg" alt="Nigerian jollof rice served with sides"><div class="photo-caption">Made fresh. Served with love.<small>Real Nigerian flavour, every time.</small></div></div></div></section>
+<section class="trust-strip"><div class="container trust-grid"><div><strong>🍲 Freshly prepared</strong><span>Made to order, not mass produced</span></div><div><strong>🛵 Local delivery</strong><span>Selected areas across Lagos</span></div><div><strong>💬 Easy ordering</strong><span>Simple, friendly customer support</span></div></div></section>
+<section class="section" id="menu"><div class="container"><div class="section-head"><span class="eyebrow">From our kitchen to you</span><h2>Find your next favourite</h2><p>Browse the menu and add something delicious to your basket.</p></div>
+<div class="menu-tools"><div class="category-list"><button class="category active" data-category="all">All meals</button><button class="category" data-category="rice">Rice</button><button class="category" data-category="swallow">Swallow</button><button class="category" data-category="soups">Soups</button><button class="category" data-category="protein">Protein</button><button class="category" data-category="sides">Sides</button><button class="category" data-category="drinks">Drinks</button></div><input id="menu-search" class="search" type="search" placeholder="Search the menu…"></div>
+<div class="food-grid" id="food-grid"></div></div></section>
+<section class="feature-band" id="story"><div class="container feature-grid"><div><span class="eyebrow" style="color:#f1a27c">The Vickies Kitchen way</span><h2>Food that feels like home.</h2><p>We believe the best meals bring people together. Our kitchen celebrates the dishes Nigerians love, with generous portions, familiar flavours and care in every order.</p><div class="feature-points"><span>✓ Thoughtful ingredients</span><span>✓ Big, comforting flavours</span><span>✓ Made with care</span></div></div><div class="feature-photo"><img src="https://vannys.ng/assets/img/main_banner_vanny.jpg" alt="Nigerian jollof rice with chicken and plantain" loading="lazy"></div></div></section>
+<section class="section"><div class="container" style="text-align:center"><span class="eyebrow">Ready when you are</span><h2 class="serif" style="font-size:2.3rem;margin:10px 0">Your next great meal is a few taps away.</h2><p class="muted" style="margin-bottom:20px">Choose your favourites and we’ll take it from there.</p><a class="btn" href="#menu">Order from the menu →</a></div></section>
+</main>
+
+<footer class="site-footer"><div class="container"><div class="footer-grid">
+<div><a class="brand" href="index.html">Vickies <span style="color:white">Kitchen.</span></a><p style="margin-top:13px;max-width:330px">Comforting Nigerian favourites, prepared fresh and delivered with care across selected parts of Lagos.</p></div>
+<div><h3>Explore</h3><a href="index.html">Home</a><a href="index.html#menu">Our menu</a><a href="index.html#story">Our story</a><a href="checkout.html">Checkout</a></div>
+<div><h3>Need help?</h3><a href="https://wa.me/2348000000000">WhatsApp: 0800 000 0000</a><a href="mailto:hello@vickieskitchen.example">Email us</a><a href="admin.html">Owner dashboard</a></div>
+</div><div class="footer-bottom"><span>© 2026 Vickies Kitchen. All rights reserved.</span><span>Made with care in Lagos, Nigeria.</span></div></div></footer>
+
+<div class="mobile-cart"><div><strong><span data-cart-count>0</span> items</strong><br><span data-cart-total>₦0</span></div><button onclick="openCart()">View basket →</button></div>
+
+<div class="overlay" id="overlay" onclick="closeCart()"></div>
+<aside class="cart-drawer" id="cart-drawer"><div class="drawer-head"><div><span class="eyebrow">YOUR SELECTION</span><h2 class="serif">Your basket</h2></div><button class="icon-btn" onclick="closeCart()" aria-label="Close cart">✕</button></div><div class="drawer-items" id="drawer-items"></div><div class="drawer-total"><div class="total-line"><span>Subtotal</span><span id="drawer-total">₦0</span></div><a class="btn" style="width:100%" href="checkout.html">Continue to checkout →</a><p class="muted" style="font-size:.72rem;margin-top:10px">Delivery fee is calculated at checkout.</p></div></aside><div class="toast" id="toast"></div>
+
+<script src="app.js"></script></body></html>
